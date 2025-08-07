@@ -1,0 +1,9 @@
+local Library =
+loadstring(game:HttpGet("https://pastebin.com/raw/Wc217YmK"))()
+local Window = Library.CreateLib("Name", "Midnight")
+local Tab = Window:NewTab("TabName")
+local Section = Tab:NewSection("Section Name")
+Section:NewButton("ButtonText", "ButtonInfo", function()
+https://raw.githubusercontent.com/S4nZz/bt_project/main/Games/BlacktrapScript.txt
+print("Clicked")
+end)
